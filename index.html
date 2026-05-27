@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李梦格 · 生日快乐 | 麦田里的温柔庆生</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="preloader">
+        <div class="loader-wheat"></div>
+        <p>为梦格准备惊喜中…</p>
+    </div>
+
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+    <!-- Hero -->
+    <header id="hero" class="hero">
+        <div class="hero-media">
+            <img src="9.jpg" alt="李梦格" class="hero-bg-img" id="hero-bg-img">
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Happy Birthday</p>
+            <p class="hero-name">李梦格</p>
+            <h1 class="hero-title">生日快乐</h1>
+            <p class="hero-tagline">麦田温柔风起 · 愿你被世界轻轻拥抱</p>
+            <span class="hero-accent" aria-hidden="true">🌾</span>
+        </div>
+        <a href="#main-nav" class="hero-scroll" aria-label="向下滚动">
+            <span class="hero-scroll-text">向下</span>
+            <span class="hero-scroll-icon"></span>
+        </a>
+    </header>
+
+    <nav id="main-nav" class="main-nav">
+        <ul class="nav-left">
+            <li><a href="#hero" class="active">庆生首页</a></li>
+            <li><a href="#star">关于梦格</a></li>
+            <li><a href="#gallery">美好瞬间</a></li>
+            <li><a href="#blessings">生日祝福</a></li>
+            <li><a href="#wishes">写下心意</a></li>
+        </ul>
+        <ul class="nav-right">
+            <li><button type="button" id="btn-cake" title="点击撒祝福">🎂</button></li>
+            <li><button type="button" id="btn-sow" title="播种麦粒祝福">🌾</button></li>
+        </ul>
+    </nav>
+
+    <main class="content-wrap">
+        <!-- 主人公核心区 -->
+        <section id="star" class="star-section reveal">
+            <div class="star-card">
+                <div class="star-photo-wrap">
+                    <img src="1.jpg" alt="李梦格" class="star-photo" id="main-portrait">
+                    <div class="star-photo-ring"></div>
+                    <span class="star-badge">今日寿星</span>
+                </div>
+                <div class="star-info">
+                    <p class="star-label">🌾 麦田庆生 · 主角登场</p>
+                    <h2 class="star-name">李梦格</h2>
+                    <p class="star-birthday">🎂 愿你新的一岁，明媚如初，温柔且有力量</p>
+                    <p class="star-desc">
+                        就像《种地吧》里那句——<em>「相信土地的力量」</em>——你也相信生活里的美好会发芽。
+                        认真生活的梦格，值得被麦浪、星光和所有温柔包围。今天，整个世界为你庆生。
+                    </p>
+                    <div class="star-tags">
+                        <span>✨ 独一无二</span>
+                        <span>🌻 向阳而生</span>
+                        <span>💛 被偏爱</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <article class="post featured-post reveal" id="intro">
+            <header class="post-header">
+                <time datetime="2026-05-27">2026年5月27日 · 专属庆生</time>
+                <h2 class="post-title">致李梦格：愿你收获属于自己的金色年华</h2>
+            </header>
+            <div class="post-body">
+                <p class="lead">后陡门的晚风里，麦芒会轻轻碰你的肩。今天不只想聊土地与耕耘——更想对你说：<strong>李梦格，生日快乐。</strong></p>
+                <p>你用笑容灌溉日常，用善良回应世界。新的一岁，愿你像麦种破土般勇敢，像玫瑰绽放般浪漫，像秋收时节般丰盛而踏实。</p>
+            </div>
+        </article>
+
+        <!-- 今日庆生 -->
+        <section id="countdown" class="section-block reveal countdown-warm">
+            <h3 class="section-label">梦格的庆生时刻</h3>
+            <p class="countdown-greeting">🎈 今天是属于你的日子，每一秒都值得被珍藏 🎈</p>
+            <div class="countdown-grid">
+                <div class="cd-item cd-warm"><span id="cd-hours">00</span><small>时</small></div>
+                <div class="cd-item cd-warm"><span id="cd-mins">00</span><small>分</small></div>
+                <div class="cd-item cd-warm"><span id="cd-secs">00</span><small>秒</small></div>
+                <div class="cd-item cd-warm cd-highlight"><span>∞</span><small>被爱的瞬间</small></div>
+            </div>
+            <p class="countdown-note">今夜零点前 · 让快乐再久一点</p>
+        </section>
+
+        <!-- 三栏祝福 + 照片 2-4 -->
+        <section id="blessings" class="section-block">
+            <h3 class="section-label reveal">送给梦格的三份温柔</h3>
+            <div class="cards-3">
+                <article class="farm-card warm-card reveal" data-tilt>
+                    <div class="card-img">
+                        <img src="2.jpg" alt="李梦格的美好瞬间" loading="lazy">
+                    </div>
+                    <h4>播种 · 希望</h4>
+                    <p>梦格，愿你的每一个小愿望，都像麦种一样，在时光里悄悄长成惊喜。</p>
+                    <button type="button" class="card-btn" data-msg="🌱 梦格，愿你每一天都有新的发芽与欢喜！">拆开祝福</button>
+                </article>
+                <article class="farm-card warm-card reveal" data-tilt>
+                    <div class="card-img">
+                        <img src="5.jpg" alt="李梦格的美好瞬间" loading="lazy">
+                    </div>
+                    <h4>生长 · 勇敢</h4>
+                    <p>那些认真生活的日子，都会变成你的底气。生日快乐，永远勇敢做自己。</p>
+                    <button type="button" class="card-btn" data-msg="💛 梦格，你值得世间所有的温柔与偏爱！">拆开祝福</button>
+                </article>
+                <article class="farm-card warm-card reveal" data-tilt>
+                    <div class="card-img">
+                        <img src="6.jpg" alt="李梦格的美好瞬间" loading="lazy">
+                    </div>
+                    <h4>收获 · 庆典</h4>
+                    <p>今天不许不开心！愿李梦格新的一岁，收获满满的爱与闪闪发光的快乐。</p>
+                    <button type="button" class="card-btn" data-msg="🎂 梦格生日快乐！愿你被麦香与蛋糕的甜蜜包围！">拆开祝福</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- 相册 · 7 张 -->
+        <section id="gallery" class="section-block">
+            <h3 class="section-label reveal">梦格的美好瞬间 · 七张珍藏</h3>
+            <p class="section-desc reveal">每一帧都是你闪闪发光的模样，点击可放大浏览。</p>
+
+            <div class="photo-grid photo-grid--7 reveal">
+                <figure class="photo-grid-item" data-index="0">
+                    <img src="1.jpg" alt="李梦格">
+                    <figcaption>笑容如初</figcaption>
+                </figure>
+                <figure class="photo-grid-item" data-index="1">
+                    <img src="2.jpg" alt="李梦格">
+                    <figcaption>温柔时光</figcaption>
+                </figure>
+                <figure class="photo-grid-item" data-index="2">
+                    <img src="5.jpg" alt="李梦格">
+                    <figcaption>自在如风</figcaption>
+                </figure>
+                <figure class="photo-grid-item" data-index="3">
+                    <img src="6.jpg" alt="李梦格">
+                    <figcaption>岁岁常欢</figcaption>
+                </figure>
+                <figure class="photo-grid-item" data-index="4">
+                    <img src="7.jpg" alt="李梦格">
+                    <figcaption>心动瞬间</figcaption>
+                </figure>
+                <figure class="photo-grid-item" data-index="5">
+                    <img src="9.jpg" alt="李梦格">
+                    <figcaption>最好的你</figcaption>
+                </figure>
+                <figure class="photo-grid-item" data-index="6">
+                    <img src="8.jpg" alt="李梦格">
+                    <figcaption>被光偏爱</figcaption>
+                </figure>
+            </div>
+
+            <div class="swiper gallery-swiper reveal">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="1.jpg" alt="李梦格"></div>
+                    <div class="swiper-slide"><img src="2.jpg" alt="李梦格"></div>
+                    <div class="swiper-slide"><img src="5.jpg" alt="李梦格"></div>
+                    <div class="swiper-slide"><img src="6.jpg" alt="李梦格"></div>
+                    <div class="swiper-slide"><img src="7.jpg" alt="李梦格"></div>
+                    <div class="swiper-slide"><img src="8.jpg" alt="李梦格"></div>
+                    <div class="swiper-slide"><img src="9.jpg" alt="李梦格"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!-- 种地吧主题祝福（点缀） -->
+        <section id="farm-wishes" class="section-block reveal">
+            <h3 class="section-label">用「种地吧」的方式说爱你</h3>
+            <div class="wish-cards-row">
+                <div class="mini-wish">🌾 相信土地的力量，也相信李梦格的力量</div>
+                <div class="mini-wish">🌹 愿你像后陡门的玫瑰，热烈又纯粹</div>
+                <div class="mini-wish">🎵 「在荒芜里种出一朵花」——你就是那朵花</div>
+                <div class="mini-wish">🌾 不让麦子烂在地里，也不让快乐溜走</div>
+            </div>
+        </section>
+
+        <!-- 互动麦田 -->
+        <section id="interactive-field" class="section-block reveal">
+            <h3 class="section-label">为梦格播下祝福的麦粒</h3>
+            <canvas id="field-canvas" width="800" height="360"></canvas>
+            <p class="field-hint">鼠标划过麦浪 · 点击播撒给梦格的生日麦粒 ✨</p>
+        </section>
+
+        <!-- 时间轴 → 梦格的一年 -->
+        <section id="timeline" class="section-block">
+            <h3 class="section-label reveal">梦格的成长纪念 · 一岁一礼</h3>
+            <div class="timeline">
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <time>过去</time>
+                    <h4>遇见更好的你</h4>
+                    <p>那些笑着走过的日子，都成了今天最温柔的底色。</p>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <time>今天</time>
+                    <h4>李梦格 · 生日快乐</h4>
+                    <p>蛋糕、蜡烛、祝福与拥抱——今天你是唯一的主角。</p>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <time>未来</time>
+                    <h4>收获金色年华</h4>
+                    <p>愿你像麦田等待丰收一样，笃定地走向更明亮的明天。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 长信 -->
+        <article class="post long-post reveal">
+            <div class="letter-photo">
+                <img src="7.jpg" alt="李梦格">
+            </div>
+            <h2 class="post-title">写给李梦格的一封信</h2>
+            <div class="post-body">
+                <p>亲爱的梦格：</p>
+                <p>生日快乐。</p>
+                <p>我们借《种地吧》里那片土地想说：认真生活的人，终会被生活温柔以待。你就是这样的人——温暖、明亮，让人看见就想靠近。</p>
+                <p>愿新的一岁——</p>
+                <ul class="wish-list">
+                    <li>愿你想要的都能实现，意外的惊喜也常常降临；</li>
+                    <li>愿你永远保有少年般的热忱，和土地一样踏实的安心；</li>
+                    <li>愿有人陪你吃很多顿饭，说很多废话，走很多路；</li>
+                    <li>愿你永远做李梦格，不必成为任何人。</li>
+                </ul>
+                <p>后陡门的风会记得每一个认真的人。今天，风也记得你。</p>
+                <p class="sign">—— 祝你生日快乐，不止今天 🎂🌾💛</p>
+            </div>
+        </article>
+
+        <!-- 留言板 -->
+        <section id="wishes" class="section-block">
+            <h3 class="section-label reveal">给梦格写下你的心意</h3>
+            <form id="wish-form" class="wish-form reveal">
+                <input type="text" id="wish-name" placeholder="你的名字" maxlength="20" required>
+                <textarea id="wish-text" placeholder="写下对李梦格的生日祝福…" maxlength="200" required></textarea>
+                <button type="submit">送给梦格 🎂</button>
+            </form>
+            <ul id="wish-list" class="wish-wall"></ul>
+        </section>
+
+        <footer class="site-footer reveal">
+            <p>🎂 李梦格 · 生日快乐 · 永远被爱</p>
+            <p>相信土地的力量，也相信你的光芒 🌾</p>
+            <p class="footer-small">种地吧主题庆生页 · 专属于李梦格</p>
+        </footer>
+    </main>
+
+    <!-- 灯箱 -->
+    <div id="lightbox" class="lightbox" hidden>
+        <button type="button" class="lightbox-close" aria-label="关闭">×</button>
+        <button type="button" class="lightbox-prev" aria-label="上一张">‹</button>
+        <img id="lightbox-img" src="" alt="李梦格">
+        <button type="button" class="lightbox-next" aria-label="下一张">›</button>
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
